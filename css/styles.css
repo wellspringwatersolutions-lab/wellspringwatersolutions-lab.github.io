@@ -147,3 +147,10 @@ a.contact-card:hover{border-color:var(--blue)}
 .town-links a{display:block;background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:1rem 1.2rem;font-weight:700;text-decoration:none;color:var(--navy);box-shadow:0 2px 0 rgba(2,23,68,.03)}
 .town-links a:hover{border-color:var(--teal-dk)}
 .hero h1{font-family:"Oswald","Arial Narrow",Impact,sans-serif;font-weight:700;text-transform:uppercase;letter-spacing:.02em;line-height:1.02;font-size:clamp(2.8rem,8vw,4.8rem)}
+
+/* Breadcrumbs, guides, and content pages */
+.crumbs{background:#f4fafd;border-bottom:1px solid var(--line);font-size:.92rem}
+.crumbs ol{list-style:none;margin:0;padding:.6rem 0;display:flex;flex-wrap:wrap;gap:.35rem;color:var(--muted)}
+.crumbs li+li::before{content:"\203A";margin-right:.35rem;color:var(--muted)}
+.crumbs a{color:var(--blue);text-decoration:none;font-weight:600}.crumbs a:hover{text-decoration:underline}
+.guide h2{margin-top:2rem}.guide h3{margin-top:1.4rem}.guide h2:first-child{margin-top:0}
